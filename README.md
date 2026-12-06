@@ -16,12 +16,6 @@ Games with unknown mode data are skipped either way, and the same goes for famil
 
 Once you have a list, hit **Pick a random game**. If you don't want a specific game in the pool, mark it with the red X. You can clear those exclusions later, and **Roll again** gives you another pick without repeating the last game when there are alternatives.
 
-## What makes it different
-
-- **Steam Family aware.** It reads your family library through a signed-in Steam window and counts the available copies instead of pretending every shared game is free for everyone.
-- **Local by default.** No separate sign-up, no backend, no telemetry. It uses your Steam account; the API key stays in the Windows Credential Manager and requests go directly to Steam.
-- **Open source.** MIT licensed, so you can read the code or build it yourself.
-
 ## Steam Family
 
 Steam doesn't offer a public API for Steam Families. To include family-shared games, the app opens a Steam window and reads the family library with your Steam login in that window. You can start the import from Settings; after the first one it refreshes on startup.

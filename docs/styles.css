@@ -151,6 +151,9 @@ code {
 }
 
 .nav-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
   color: var(--muted);
   font-size: 0.9rem;
   text-decoration: none;
@@ -325,6 +328,9 @@ details p {
 }
 
 .footer-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
   color: var(--muted);
   text-decoration: none;
 }
