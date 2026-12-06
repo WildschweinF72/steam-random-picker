@@ -2,7 +2,7 @@
 
 [![Watch the 27-second demo](docs/assets/screenshot-library.webp)](docs/assets/steam-random-picker-demo.mp4)
 
-▶ **[Watch the 27-second demo](docs/assets/steam-random-picker-demo.mp4)** — compare a friend group's Steam libraries and pick a game.
+**[Watch the 27-second demo](docs/assets/steam-random-picker-demo.mp4)** — compare a friend group's Steam libraries and pick a game.
 
 You don't know what games to play with your friends? Pick a few people, compare your Steam libraries, and get one game everyone can play.
 
