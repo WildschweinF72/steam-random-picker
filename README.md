@@ -1,6 +1,6 @@
 # Steam Random Picker
 
-[<img src="docs/assets/screenshot-library.webp" width="640" alt="Watch the 27-second demo">](docs/assets/steam-random-picker-demo.mp4)
+https://github.com/user-attachments/assets/6cc85267-e211-4afb-9fe7-698330c82e02
 
 **[Watch the 27-second demo](docs/assets/steam-random-picker-demo.mp4)** — compare a friend group's Steam libraries and pick a game.
 
