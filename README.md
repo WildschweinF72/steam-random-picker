@@ -1,6 +1,6 @@
 # Steam Random Picker
 
-https://github.com/user-attachments/assets/6cc85267-e211-4afb-9fe7-698330c82e02
+https://github.com/user-attachments/assets/aada69c0-33e8-4b3b-9fad-46952af02b4c
 
 You don't know what games to play with your friends? Pick a few people, compare your Steam libraries, and get one game everyone can play.
 
