@@ -1,8 +1,6 @@
 # Steam Random Picker
 
-You don't know what games to play with your friends? That's the reason this app exists.
-
-Pick a few friends, let it look through everyone's Steam libraries, and get one game the whole group can actually play.
+You don't know what games to play with your friends? Pick a few people, compare your Steam libraries, and get one game everyone can play.
 
 ## What it does
 
