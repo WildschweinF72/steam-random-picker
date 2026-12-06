@@ -2,8 +2,6 @@
 
 https://github.com/user-attachments/assets/6cc85267-e211-4afb-9fe7-698330c82e02
 
-**[Watch the 27-second demo](docs/assets/steam-random-picker-demo.mp4)** — compare a friend group's Steam libraries and pick a game.
-
 You don't know what games to play with your friends? Pick a few people, compare your Steam libraries, and get one game everyone can play.
 
 [Download the installer](https://github.com/WildschweinF72/steam-random-picker/releases/download/v1.0.0/Steam.Random.Picker_1.0.0_x64-setup.exe) · [Portable version](https://github.com/WildschweinF72/steam-random-picker/releases/download/v1.0.0/Steam.Random.Picker_1.0.0_x64-portable.exe) · [Website](https://wildschweinf72.github.io/steam-random-picker/)
