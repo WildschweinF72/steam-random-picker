@@ -229,7 +229,8 @@ code {
 }
 
 .screenshot {
-  margin: 0 0 8px;
+  max-width: 640px;
+  margin: 0 auto 8px;
   padding: 8px;
   border: 1px solid var(--line);
   background: var(--surface);
