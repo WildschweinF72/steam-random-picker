@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Steam Random Picker</title>
+  <meta name="description" content="A Windows app that compares the Steam libraries of your friend group and picks a game everyone can play, including shared Steam Family games. Requires a Steam account and a free Steam Web API key.">
+  <link rel="canonical" href="https://wildschweinf72.github.io/steam-random-picker/">
+  <link rel="icon" href="assets/favicon.png" sizes="any">
+  <meta name="theme-color" content="#111315">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Steam Random Picker">
+  <meta property="og:description" content="Compare your Steam group's libraries and pick one game everyone can play. Requires a Steam account and a free Steam Web API key.">
+  <meta property="og:url" content="https://wildschweinf72.github.io/steam-random-picker/">
+  <meta property="og:image" content="https://wildschweinf72.github.io/steam-random-picker/assets/social-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Steam Random Picker">
+  <meta name="twitter:description" content="Compare your Steam group's libraries and pick one game everyone can play. Steam account and API key required.">
+  <meta name="twitter:image" content="https://wildschweinf72.github.io/steam-random-picker/assets/social-preview.png">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Steam Random Picker",
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "Windows 10, Windows 11",
+    "description": "A local Windows app that compares Steam libraries and picks a game a friend group can play together, including shared Steam Family games.",
+    "url": "https://wildschweinf72.github.io/steam-random-picker/",
+    "downloadUrl": "https://github.com/WildschweinF72/steam-random-picker/releases/latest",
+    "license": "https://opensource.org/license/mit",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "author": {
+      "@type": "Person",
+      "name": "WildschweinF",
+      "url": "https://github.com/WildschweinF72"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="./">Steam Random Picker</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#family">Steam Family</a>
+        <a href="#setup">Setup</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://github.com/WildschweinF72/steam-random-picker" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="intro">
+      <h1>Steam Random Picker</h1>
+      <p class="lead">A Windows app that compares the Steam libraries of your friend group and picks a game everyone can play. Shared Steam Family games are included when the family has enough copies.</p>
+
+      <p class="download-row">
+        <a class="button" href="https://github.com/WildschweinF72/steam-random-picker/releases/download/v1.0.0/Steam.Random.Picker_1.0.0_x64-setup.exe" rel="noopener">Download installer</a>
+        <a href="https://github.com/WildschweinF72/steam-random-picker/releases/download/v1.0.0/Steam.Random.Picker_1.0.0_x64-portable.exe" rel="noopener">Portable version</a>
+        <span class="download-note">Version 1.0.0 · Windows 10/11 · 64-bit</span>
+      </p>
+
+      <div class="requirements">
+        <h2>Requirements</h2>
+        <ul>
+          <li>A Steam account with a public profile and public game details.</li>
+          <li>A free Steam Web API key. The app links to Valve’s key page during setup.</li>
+          <li>64-bit Windows 10 or 11.</li>
+        </ul>
+        <p>The installer is not code-signed yet. Windows SmartScreen may show a warning.</p>
+      </div>
+
+      <figure class="screenshot">
+        <img src="assets/screenshot-library.webp" width="1180" height="689" alt="Steam Random Picker game list showing multiplayer and Steam Family information.">
+        <figcaption>The game list after comparing the selected Steam libraries.</figcaption>
+      </figure>
+    </section>
+
+    <section id="about" class="section">
+      <h2>What it does</h2>
+      <ul>
+        <li>Compares the libraries of the friends you select and keeps only games everyone can access.</li>
+        <li>Checks Steam’s multiplayer data. Games with unknown mode data are skipped.</li>
+        <li>Counts Steam Family copies for the family members in the group.</li>
+        <li>Picks one game, lets you exclude games you do not want, and lets you roll again.</li>
+      </ul>
+      <p>Private libraries outside your Steam Family cannot be compared. Steam also does not expose every multiplayer mode.</p>
+    </section>
+
+    <section id="family" class="section">
+      <h2>Steam Family</h2>
+      <p>Steam does not offer a public API for Steam Families. The app opens a Steam sign-in window, reads the family library through that web session, and stores the result locally. It refreshes on startup after the first import.</p>
+      <p>A family-shared game is only offered when the family has enough copies for the selected family members to play at the same time. Friends outside the family still need their own copy.</p>
+      <p>This import is best-effort. Steam can change the family page, and the import may need an update when it does. The rest of the app keeps working if that happens.</p>
+    </section>
+
+    <section id="setup" class="section">
+      <h2>Setup</h2>
+      <ol class="setup-list">
+        <li>
+          <h3>Create a Steam Web API key</h3>
+          <p>Open <a href="https://steamcommunity.com/dev/apikey" rel="noopener">Steam’s API key page</a> and register a key. The domain can be anything, for example <code>localhost</code>.</p>
+        </li>
+        <li>
+          <h3>Paste it into the app</h3>
+          <p>The app checks the key before saving it to the Windows Credential Manager. Then sign in through Steam OpenID. Your Steam password is entered in Steam’s window, not in this app.</p>
+        </li>
+        <li>
+          <h3>Pick your group</h3>
+          <p>Select the friends you want to compare, choose whether to include singleplayer games, and press <strong>Pick a random game</strong>.</p>
+        </li>
+      </ol>
+
+    </section>
+
+    <section id="privacy" class="section">
+      <h2>Local data</h2>
+      <p>The app has no separate sign-up. It uses your Steam account and a Steam Web API key.</p>
+      <ul>
+        <li>The API key is stored in the Windows Credential Manager.</li>
+        <li>The session file only contains your SteamID and the time it was saved.</li>
+        <li>The app has no backend and no telemetry. Requests go directly to Steam.</li>
+        <li>The family library is cached locally and can be removed in Settings.</li>
+      </ul>
+    </section>
+
+    <section id="faq" class="section">
+      <h2>FAQ</h2>
+      <details>
+        <summary>Is it free?</summary>
+        <p>Yes. The app is free and MIT licensed. It uses your normal Steam account; there is no separate sign-up or subscription.</p>
+      </details>
+      <details>
+        <summary>Why does it need an API key?</summary>
+        <p>Steam’s Web API requires a key to read public profiles and owned games. The app stores it in the Windows Credential Manager and sends it only to Steam.</p>
+      </details>
+      <details>
+        <summary>Does it upload my library?</summary>
+        <p>No. The app requests data directly from Steam and keeps its cache on your PC. There is no backend and no telemetry.</p>
+      </details>
+      <details>
+        <summary>Why does SmartScreen warn me?</summary>
+        <p>The installer is not code-signed yet. The source is public, and the release includes SHA-256 checksums if you want to verify the download.</p>
+      </details>
+      <details>
+        <summary>Do private profiles work?</summary>
+        <p>No. Friends need a public profile and public game details. Steam does not expose private libraries to the app.</p>
+      </details>
+      <details>
+        <summary>Does it run on Linux or macOS?</summary>
+        <p>Not right now. The current build is for 64-bit Windows 10 and 11.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>Made by <a href="https://github.com/WildschweinF72" rel="noopener">WildschweinF</a>. MIT license.</p>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="https://github.com/WildschweinF72/steam-random-picker" rel="noopener">GitHub</a>
+        <a href="https://github.com/WildschweinF72/steam-random-picker/releases" rel="noopener">Releases</a>
+        <a href="why-steam-families.html">Steam Family notes</a>
+        <a href="https://github.com/WildschweinF72/steam-random-picker/blob/main/LICENSE" rel="noopener">License</a>
+      </nav>
+    </div>
+    <div class="wrap legal">Not affiliated with Valve. Steam is a trademark of Valve Corporation. Game names and artwork belong to their respective owners.</div>
+  </footer>
+</body>
+</html>

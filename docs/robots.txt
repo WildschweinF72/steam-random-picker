@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wildschweinf72.github.io/steam-random-picker/sitemap.xml
