@@ -2,7 +2,7 @@
 
 You don't know what games to play with your friends? That's the reason this app exists.
 
-Pick a few friends, let it look through everyone's Steam libraries, and get one game the whole group can actually play. No spreadsheet, no scrolling through the store for an hour.
+Pick a few friends, let it look through everyone's Steam libraries, and get one game the whole group can actually play.
 
 ## What it does
 
